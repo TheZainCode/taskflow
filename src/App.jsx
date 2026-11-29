@@ -4,6 +4,7 @@ import Select from "./components/ui/Select";
 import Badge from "./components/ui/Badge";
 import Card from "./components/ui/Card";
 import Sidebar from "./components/layout/Sidebar";
+import Header from "./components/layout/Header";
 
 function App(){
   const taskStatusOptions = [
@@ -14,6 +15,7 @@ function App(){
   return (
     <>
     <Sidebar />
+    <Header />
     <div className="min-h-screen bg-gray-50 flex flex-col items-center justify-center w-full px-4 gap-6">
         <h1 className="text-2xl font-bold text-gray-800">TaskFlow Dashboard</h1>
         
