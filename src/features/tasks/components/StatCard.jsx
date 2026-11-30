@@ -5,7 +5,7 @@ function StatCard({label, value, icon, description, color="primary"}){
   primary: "text-[var(--color-primary)]",
   success: "text-[var(--color-success)]",
   warning: "text-[var(--color-warning)]",
-  danger: "text-[var(--color-danger)]",
+  info: "text-[var(--color-info)]",
 };
     return(
         <Card className="flex justify-between items-center">
