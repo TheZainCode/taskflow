@@ -1,11 +1,14 @@
 import StatCard from "../features/tasks/components/StatCard";
 import { Layers, CheckCircle2, Clock, CircleDot } from "lucide-react";
 import Button from "../components/ui/Button";
+import { useTasks } from "../features/tasks/context/TasksContext";
 function Dashboard(){
+    const { tasks } =useTasks()
     return(
         <div className="flex flex-col gap-6">
                 <section className="flex flex-col gap-3">
                     <h1 className="page-title">Overview</h1>
+                    <p>Total Tasks: {tasks.length}</p>
                     <p className="text-sm font-medium text-[var(--color-muted-text)]">Track your tasks and progress at a glance.</p>
                 </section>
                 <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
